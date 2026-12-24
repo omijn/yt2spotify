@@ -1,0 +1,10 @@
+name: yt2spotify
+description: Cloud infrastructure for yt2spotify
+runtime:
+  name: nodejs
+  options:
+    packagemanager: pnpm
+config:
+  pulumi:tags:
+    value:
+      pulumi:template: gcp-typescript
